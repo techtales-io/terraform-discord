@@ -6,5 +6,13 @@ metadata:
   namespace: techtales.io
 spec:
   displayName: 🤖・titan-ai
-  owner: crowlex
+  permissions:
+    private: true
+    users:
+      - crowlex
+      - hermes
+      - titan-ai
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

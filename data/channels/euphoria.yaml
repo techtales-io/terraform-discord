@@ -6,5 +6,13 @@ metadata:
   namespace: techtales.io
 spec:
   displayName: 🤖・euphoria
-  owner: tyriis
+  permissions:
+    private: true
+    users:
+      - tyriis
+      - hermes
+      - euphoria
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

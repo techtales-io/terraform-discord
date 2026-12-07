@@ -261,3 +261,109 @@ moved {
   from = discord_channel_permission.allow_hermes["hermes-techninik"]
   to   = discord_channel_permission.allow_hermes["nova"]
 }
+
+# owner channels -> spec.permissions
+
+# euphoria
+moved {
+  from = discord_channel_permission.deny_everyone["euphoria"]
+  to   = discord_channel_permission.everyone["channel/euphoria"]
+}
+
+moved {
+  from = discord_channel_permission.allow_owner["euphoria"]
+  to   = discord_channel_permission.user["channel/euphoria/tyriis"]
+}
+
+moved {
+  from = discord_channel_permission.allow_hermes["euphoria"]
+  to   = discord_channel_permission.user["channel/euphoria/hermes"]
+}
+
+moved {
+  from = discord_channel_permission.allow_admin["euphoria"]
+  to   = discord_channel_permission.role["channel/euphoria/admin"]
+}
+
+moved {
+  from = discord_channel_permission.allow_euphoria
+  to   = discord_channel_permission.user["channel/euphoria/euphoria"]
+}
+
+# moira
+moved {
+  from = discord_channel_permission.deny_everyone["moira"]
+  to   = discord_channel_permission.everyone["channel/moira"]
+}
+
+moved {
+  from = discord_channel_permission.allow_owner["moira"]
+  to   = discord_channel_permission.user["channel/moira/jazzlyn"]
+}
+
+moved {
+  from = discord_channel_permission.allow_hermes["moira"]
+  to   = discord_channel_permission.user["channel/moira/hermes"]
+}
+
+moved {
+  from = discord_channel_permission.allow_admin["moira"]
+  to   = discord_channel_permission.role["channel/moira/admin"]
+}
+
+moved {
+  from = discord_channel_permission.allow_moira
+  to   = discord_channel_permission.user["channel/moira/moira"]
+}
+
+# titan-ai
+moved {
+  from = discord_channel_permission.deny_everyone["titan-ai"]
+  to   = discord_channel_permission.everyone["channel/titan-ai"]
+}
+
+moved {
+  from = discord_channel_permission.allow_owner["titan-ai"]
+  to   = discord_channel_permission.user["channel/titan-ai/crowlex"]
+}
+
+moved {
+  from = discord_channel_permission.allow_hermes["titan-ai"]
+  to   = discord_channel_permission.user["channel/titan-ai/hermes"]
+}
+
+moved {
+  from = discord_channel_permission.allow_admin["titan-ai"]
+  to   = discord_channel_permission.role["channel/titan-ai/admin"]
+}
+
+moved {
+  from = discord_channel_permission.allow_titan_ai
+  to   = discord_channel_permission.user["channel/titan-ai/titan-ai"]
+}
+
+# nova
+moved {
+  from = discord_channel_permission.deny_everyone["nova"]
+  to   = discord_channel_permission.everyone["channel/nova"]
+}
+
+moved {
+  from = discord_channel_permission.allow_owner["nova"]
+  to   = discord_channel_permission.user["channel/nova/techinik"]
+}
+
+moved {
+  from = discord_channel_permission.allow_hermes["nova"]
+  to   = discord_channel_permission.user["channel/nova/hermes"]
+}
+
+moved {
+  from = discord_channel_permission.allow_admin["nova"]
+  to   = discord_channel_permission.role["channel/nova/admin"]
+}
+
+moved {
+  from = discord_channel_permission.allow_nova
+  to   = discord_channel_permission.user["channel/nova/nova"]
+}

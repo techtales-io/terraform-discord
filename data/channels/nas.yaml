@@ -7,4 +7,9 @@ metadata:
 spec:
   displayName: 📢・nas
   topic: synology disk station alerts and infos
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

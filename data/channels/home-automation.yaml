@@ -7,4 +7,9 @@ metadata:
 spec:
   displayName: 🧙・home-automation
   topic: beep beep beep
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

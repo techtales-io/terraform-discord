@@ -6,3 +6,11 @@ metadata:
   namespace: techtales.io
 spec:
   displayName: 👦・crowlex・🎮
+  permissions:
+    private: true
+    users:
+      - crowlex
+    roles:
+      - admin
+      - techtales-automation
+  syncPermissionsWithCategory: false
