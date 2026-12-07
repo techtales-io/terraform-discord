@@ -71,6 +71,8 @@ Every listed user and role gets VIEW_CHANNEL, SEND_MESSAGES and READ_MESSAGE_HIS
 
 A channel with `syncPermissionsWithCategory: true` inherits the overwrites of its category. To give a channel its own overwrites, set `syncPermissionsWithCategory: false`.
 
+On a category with synced channels, use only `roles`. The provider copies each category overwrite to the synced channels as a role overwrite, so a user overwrite does not work there.
+
 **To add access:**
 
 1. Add the Discord snowflake ID to `user_ids` for a new user, or to `role_ids` for a new role, in `terraform/locals.tf`.
