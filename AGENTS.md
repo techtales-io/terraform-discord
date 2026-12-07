@@ -45,29 +45,36 @@ spec:
 - Assign it to a category by adding it to the category's `spec.channels` list in the respective `data/categories/` file.
 - The `metadata.name` MUST match the file's basename (without `.yaml`) to prevent `yaml-loader` duplicate key errors.
 
-#### Private (per-user) Channels
+#### Permissions
 
-For channels that should only be visible to specific users, add an `owner` field to the spec:
+Channels and categories accept an optional `spec.permissions` block. If the block is
+missing, the target stays public and Terraform creates no permission overwrite. The block
+works on channel manifests in `data/channels/` and on category manifests in `data/categories/`.
 
 ```yaml
 spec:
-  displayName: 🤖・crowlex
-  owner: crowlex
+  permissions:
+    private: true
+    users:
+      - tyriis
+      - hermes
+    roles:
+      - admin
   syncPermissionsWithCategory: false
 ```
 
-This automatically creates 4 `discord_channel_permission` resources per channel:
+- `private`: optional, default `false`. When `true`, it denies VIEW_CHANNEL for @everyone.
+- `users`: optional list. Names resolve through the `user_ids` map in `terraform/locals.tf`.
+- `roles`: optional list. Names resolve through the `role_ids` map in `terraform/locals.tf`.
 
-1. Deny @everyone VIEW_CHANNEL
-2. Allow the owner VIEW_CHANNEL + SEND_MESSAGES + READ_MESSAGE_HISTORY
-3. Allow @admin role the same permissions
-4. Allow the Hermes bot the same permissions
+Every listed user and role gets VIEW_CHANNEL, SEND_MESSAGES and READ_MESSAGE_HISTORY. The resources are defined in `terraform/permissions.tf`.
 
-**To add a new private user channel:**
+A channel with `syncPermissionsWithCategory: true` inherits the overwrites of its category. To give a channel its own overwrites, set `syncPermissionsWithCategory: false`.
 
-1. Create the channel YAML with `owner` and `syncPermissionsWithCategory: false`.
-2. Add the channel to the category's `spec.channels` list.
-3. Add the user's Discord snowflake ID to the `user_ids` map in `terraform/locals.tf`.
+**To add access:**
+
+1. Add the Discord snowflake ID to `user_ids` for a new user, or to `role_ids` for a new role, in `terraform/locals.tf`.
+2. Add the name to `users` or `roles` in the `spec.permissions` block.
 
 ### 3. Aesthetic Conventions
 
