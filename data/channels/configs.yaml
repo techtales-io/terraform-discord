@@ -7,4 +7,9 @@ metadata:
 spec:
   displayName: 📁・configs
   topic: configs for later
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

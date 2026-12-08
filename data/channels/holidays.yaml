@@ -7,4 +7,9 @@ metadata:
 spec:
   displayName: 🏖・holidays
   topic: holiday planning
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

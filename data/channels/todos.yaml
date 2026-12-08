@@ -7,4 +7,9 @@ metadata:
 spec:
   displayName: 📋・todos
   topic: one day…
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

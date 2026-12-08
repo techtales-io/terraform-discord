@@ -6,5 +6,13 @@ metadata:
   namespace: techtales.io
 spec:
   displayName: 🤖・moira
-  owner: jazzlyn
+  permissions:
+    private: true
+    users:
+      - jazzlyn
+      - hermes
+      - moira
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

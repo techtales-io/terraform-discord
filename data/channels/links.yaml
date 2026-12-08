@@ -7,4 +7,9 @@ metadata:
 spec:
   displayName: 🔗・links
   topic: links for later
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
   syncPermissionsWithCategory: false

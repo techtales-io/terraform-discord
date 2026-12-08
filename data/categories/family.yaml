@@ -6,6 +6,12 @@ metadata:
   namespace: techtales.io
 spec:
   displayName: 🌈・FAMILY
+  permissions:
+    private: true
+    roles:
+      - admin
+      - techtales-automation
+      - family
   channels:
     - info
     - gametime
