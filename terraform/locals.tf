@@ -53,14 +53,14 @@ locals {
   private_targets = merge(
     {
       for channel_name, channel_data in module.yaml.data.channels :
-      "channel/${channel_name}" => {
+      "channel:${channel_name}" => {
         id = module.channel[channel_name].data[0].id
       }
       if try(channel_data.spec.permissions.private, false)
     },
     {
       for category_name, category_data in module.yaml.data.categories :
-      "category/${category_name}" => {
+      "category:${category_name}" => {
         id = module.category[category_name].data.id
       }
       if try(category_data.spec.permissions.private, false)
@@ -73,17 +73,17 @@ locals {
       for target, users in merge(
         {
           for channel_name, channel_data in module.yaml.data.channels :
-          "channel/${channel_name}" => try(channel_data.spec.permissions.users, [])
+          "channel:${channel_name}" => try(channel_data.spec.permissions.users, [])
           if try(channel_data.spec.permissions.private, false)
         },
         {
           for category_name, category_data in module.yaml.data.categories :
-          "category/${category_name}" => try(category_data.spec.permissions.users, [])
+          "category:${category_name}" => try(category_data.spec.permissions.users, [])
           if try(category_data.spec.permissions.private, false)
         },
         ) : [
         for user in users : {
-          key  = "${target}/${user}"
+          key  = "${target},user:${user}"
           id   = local.private_targets[target].id
           user = user
         }
@@ -100,17 +100,17 @@ locals {
       for target, roles in merge(
         {
           for channel_name, channel_data in module.yaml.data.channels :
-          "channel/${channel_name}" => try(channel_data.spec.permissions.roles, [])
+          "channel:${channel_name}" => try(channel_data.spec.permissions.roles, [])
           if try(channel_data.spec.permissions.private, false)
         },
         {
           for category_name, category_data in module.yaml.data.categories :
-          "category/${category_name}" => try(category_data.spec.permissions.roles, [])
+          "category:${category_name}" => try(category_data.spec.permissions.roles, [])
           if try(category_data.spec.permissions.private, false)
         },
         ) : [
         for role in roles : {
-          key  = "${target}/${role}"
+          key  = "${target},role:${role}"
           id   = local.private_targets[target].id
           role = role
         }

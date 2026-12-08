@@ -2,7 +2,7 @@
 # private: deny @everyone VIEW_CHANNEL.
 # users and roles: allow read, write and history.
 
-resource "discord_channel_permission" "everyone" {
+resource "discord_channel_permission" "deny_everyone" {
   for_each     = local.private_targets
   channel_id   = each.value.id
   type         = "role"
@@ -11,7 +11,7 @@ resource "discord_channel_permission" "everyone" {
   allow        = 0
 }
 
-resource "discord_channel_permission" "user" {
+resource "discord_channel_permission" "allow_user" {
   for_each     = local.user_overwrites
   channel_id   = each.value.id
   type         = "user"
@@ -20,7 +20,7 @@ resource "discord_channel_permission" "user" {
   allow        = tonumber(local.perms_read_write_history)
 }
 
-resource "discord_channel_permission" "role" {
+resource "discord_channel_permission" "allow_role" {
   for_each     = local.role_overwrites
   channel_id   = each.value.id
   type         = "role"

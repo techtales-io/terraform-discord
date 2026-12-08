@@ -267,103 +267,103 @@ moved {
 # euphoria
 moved {
   from = discord_channel_permission.deny_everyone["euphoria"]
-  to   = discord_channel_permission.everyone["channel/euphoria"]
+  to   = discord_channel_permission.deny_everyone["channel:euphoria"]
 }
 
 moved {
   from = discord_channel_permission.allow_owner["euphoria"]
-  to   = discord_channel_permission.user["channel/euphoria/tyriis"]
+  to   = discord_channel_permission.allow_user["channel:euphoria,user:tyriis"]
 }
 
 moved {
   from = discord_channel_permission.allow_hermes["euphoria"]
-  to   = discord_channel_permission.user["channel/euphoria/hermes"]
+  to   = discord_channel_permission.allow_user["channel:euphoria,user:hermes"]
 }
 
 moved {
   from = discord_channel_permission.allow_admin["euphoria"]
-  to   = discord_channel_permission.role["channel/euphoria/admin"]
+  to   = discord_channel_permission.allow_role["channel:euphoria,role:admin"]
 }
 
 moved {
   from = discord_channel_permission.allow_euphoria
-  to   = discord_channel_permission.user["channel/euphoria/euphoria"]
+  to   = discord_channel_permission.allow_user["channel:euphoria,user:euphoria"]
 }
 
 # moira
 moved {
   from = discord_channel_permission.deny_everyone["moira"]
-  to   = discord_channel_permission.everyone["channel/moira"]
+  to   = discord_channel_permission.deny_everyone["channel:moira"]
 }
 
 moved {
   from = discord_channel_permission.allow_owner["moira"]
-  to   = discord_channel_permission.user["channel/moira/jazzlyn"]
+  to   = discord_channel_permission.allow_user["channel:moira,user:jazzlyn"]
 }
 
 moved {
   from = discord_channel_permission.allow_hermes["moira"]
-  to   = discord_channel_permission.user["channel/moira/hermes"]
+  to   = discord_channel_permission.allow_user["channel:moira,user:hermes"]
 }
 
 moved {
   from = discord_channel_permission.allow_admin["moira"]
-  to   = discord_channel_permission.role["channel/moira/admin"]
+  to   = discord_channel_permission.allow_role["channel:moira,role:admin"]
 }
 
 moved {
   from = discord_channel_permission.allow_moira
-  to   = discord_channel_permission.user["channel/moira/moira"]
+  to   = discord_channel_permission.allow_user["channel:moira,user:moira"]
 }
 
 # titan-ai
 moved {
   from = discord_channel_permission.deny_everyone["titan-ai"]
-  to   = discord_channel_permission.everyone["channel/titan-ai"]
+  to   = discord_channel_permission.deny_everyone["channel:titan-ai"]
 }
 
 moved {
   from = discord_channel_permission.allow_owner["titan-ai"]
-  to   = discord_channel_permission.user["channel/titan-ai/crowlex"]
+  to   = discord_channel_permission.allow_user["channel:titan-ai,user:crowlex"]
 }
 
 moved {
   from = discord_channel_permission.allow_hermes["titan-ai"]
-  to   = discord_channel_permission.user["channel/titan-ai/hermes"]
+  to   = discord_channel_permission.allow_user["channel:titan-ai,user:hermes"]
 }
 
 moved {
   from = discord_channel_permission.allow_admin["titan-ai"]
-  to   = discord_channel_permission.role["channel/titan-ai/admin"]
+  to   = discord_channel_permission.allow_role["channel:titan-ai,role:admin"]
 }
 
 moved {
   from = discord_channel_permission.allow_titan_ai
-  to   = discord_channel_permission.user["channel/titan-ai/titan-ai"]
+  to   = discord_channel_permission.allow_user["channel:titan-ai,user:titan-ai"]
 }
 
 # nova
 moved {
   from = discord_channel_permission.deny_everyone["nova"]
-  to   = discord_channel_permission.everyone["channel/nova"]
+  to   = discord_channel_permission.deny_everyone["channel:nova"]
 }
 
 moved {
   from = discord_channel_permission.allow_owner["nova"]
-  to   = discord_channel_permission.user["channel/nova/techinik"]
+  to   = discord_channel_permission.allow_user["channel:nova,user:techinik"]
 }
 
 moved {
   from = discord_channel_permission.allow_hermes["nova"]
-  to   = discord_channel_permission.user["channel/nova/hermes"]
+  to   = discord_channel_permission.allow_user["channel:nova,user:hermes"]
 }
 
 moved {
   from = discord_channel_permission.allow_admin["nova"]
-  to   = discord_channel_permission.role["channel/nova/admin"]
+  to   = discord_channel_permission.allow_role["channel:nova,role:admin"]
 }
 
 moved {
   from = discord_channel_permission.allow_nova
-  to   = discord_channel_permission.user["channel/nova/nova"]
+  to   = discord_channel_permission.allow_user["channel:nova,user:nova"]
 }
