@@ -14,7 +14,7 @@ spec:
     - general
     - family
     - voice-channels
-    - home-ops
+    - alerts
     - home-automation
     - agents
     - gaming-category

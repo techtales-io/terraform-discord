@@ -2,9 +2,9 @@
 apiVersion: terraform.techtales.io/v1alpha1
 kind: DiscordWebhook
 metadata:
-  name: prometheus-alertmanager
+  name: main-alertmanager
   namespace: techtales.io
 spec:
-  displayName: talos-flux - Prometheus Alertmanager
-  channel: alerts
+  displayName: main - Prometheus Alertmanager
+  channel: main-alerts
   avatar: assets/prometheus.png
