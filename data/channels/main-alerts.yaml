@@ -1,0 +1,9 @@
+---
+apiVersion: terraform.techtales.io/v1alpha1
+kind: DiscordTextChannel
+metadata:
+  name: main-alerts
+  namespace: techtales.io
+spec:
+  displayName: 🚨・main-alerts
+  topic: critical alerts from the main cluster (Prometheus Alertmanager)
