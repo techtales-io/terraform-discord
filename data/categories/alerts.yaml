@@ -2,11 +2,10 @@
 apiVersion: terraform.techtales.io/v1alpha1
 kind: DiscordCategoryChannel
 metadata:
-  name: home-ops
+  name: alerts
   namespace: techtales.io
 spec:
-  displayName: 🚢 HOME-OPS - TALOS-FLUX
+  displayName: 🚨・ALERTS
   channels:
-    - alerts
-    - flux-system
-    - botkube
+    - main-alerts
+    - utility-alerts
