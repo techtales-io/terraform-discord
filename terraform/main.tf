@@ -53,14 +53,11 @@ module "webhook" {
   assets   = module.assets.data
 }
 
-# write the webhooks to vault
+# write the generated webhooks to vault
 resource "vault_kv_secret_v2" "terraform_discord" {
-  mount               = "infra"
-  name                = "techtales/terraform-discord"
-  cas                 = 1
-  delete_all_versions = true
+  mount = "infra"
+  name  = "discord/alerts"
   data_json = jsonencode({
-    discord_token          = data.vault_generic_secret.terraform_discord.data["discord_token"]
     main_alerts_webhook    = module.webhook["main-alertmanager"].data.url
     utility_alerts_webhook = module.webhook["utility-alertmanager"].data.url
   })
