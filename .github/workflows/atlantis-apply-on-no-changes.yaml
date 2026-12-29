@@ -10,7 +10,7 @@ on:
 
 jobs:
   atlantis-apply-on-no-changes:
-    uses: techtales-io/github-workflows/.github/workflows/atlantis-apply-on-no-changes.yaml@e32250c08cb212f4ffca307310d46819ba782ecb # v0.5.12
+    uses: techtales-io/github-workflows/.github/workflows/atlantis-apply-on-no-changes.yaml@07abaf8bcc2fe59f482d87f81a257ddd2b0f7aa3 # v0.5.13
     permissions:
       contents: read
       pull-requests: write
